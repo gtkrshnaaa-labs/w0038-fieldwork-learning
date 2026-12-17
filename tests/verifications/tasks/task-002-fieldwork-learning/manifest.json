@@ -31,16 +31,16 @@
     "title": "Fieldwork Learning complete site from PRD",
     "summary": "Design stock tutoring co-op site with stage-filtered subject cards, tutor profiles, a learning plan builder with monthly estimate, and parent notes.",
     "status": "verified",
-    "revision": 2,
+    "revision": 3,
     "created_at": "2026-12-17T07:42:18.674946Z",
-    "sealed_at": "2026-12-17T11:43:13.084477Z"
+    "sealed_at": "2026-12-17T12:10:55.735970Z"
   },
   "project": {
     "name": "Fieldwork Learning",
     "path": "w0038-fieldwork-learning",
     "branch": "devv",
-    "commit": "0c9fa6ce5d5e8dfe23846cc6b806a1cf385bb04e",
-    "task_file": "tasks/003-professional-design-audit.md"
+    "commit": "15e910f6222e331b5e39eabc063d25c8f58212f1",
+    "task_file": "tasks/004-align-content-margins.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-003/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b8b2431fbb05a885bafd3103070a245d0f304ad9084f45fd955a17b37f478357",
-      "bytes": 316370
+      "sha256": "d431e6403ff66ba1205dea39f11f80300ccda8c98af9aed0adffe80884acd073",
+      "bytes": 328411
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-003/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b11b5aff4cb75a29e8a8932a112ec8501698cbc38ad6f4fcbec99ddb9ddfee1e",
-      "bytes": 253619
+      "sha256": "ced968e551c77576d05a48d1bf5f36f3b20ab7c786fa5c5de43fb3e8fab95923",
+      "bytes": 263510
     },
     {
       "id": "subjects-desktop",
       "file": "03-subjects-desktop.jpg",
-      "relativePath": "screenshots/run-002/03-subjects-desktop.jpg",
+      "relativePath": "screenshots/run-003/03-subjects-desktop.jpg",
       "state": "desktop",
       "page": "/pages/subjects.html",
       "feature": "subjects",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6e44203e350d7563d74681d126732b85dd2986c1fadf59af6d0d7f74963da1fd",
-      "bytes": 241408
+      "sha256": "bfbf948aeacb4047c1cfca67fceff408b4ee48d3689ccf955957e1f5d8e5ccff",
+      "bytes": 238865
     },
     {
       "id": "subjects-primary",
       "file": "04-subjects-primary.jpg",
-      "relativePath": "screenshots/run-002/04-subjects-primary.jpg",
+      "relativePath": "screenshots/run-003/04-subjects-primary.jpg",
       "state": "primary filter",
       "page": "/pages/subjects.html",
       "feature": "stage filter",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0fa6d185e154aae3fb395f8836165b1da850127926b1bcdebd4d5b06385fd213",
-      "bytes": 163941
+      "sha256": "3a867401f67430b52841f28e8a73af26ae662e937949b4a2a5bbbbed3d9e5446",
+      "bytes": 164090
     },
     {
       "id": "subjects-exams",
       "file": "05-subjects-exams.jpg",
-      "relativePath": "screenshots/run-002/05-subjects-exams.jpg",
+      "relativePath": "screenshots/run-003/05-subjects-exams.jpg",
       "state": "exams filter",
       "page": "/pages/subjects.html",
       "feature": "stage filter",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4ad6d6079f6bf6d639d31fc8c46f153cc693e59cc00e3152686ea7806d0fb6f2",
-      "bytes": 162790
+      "sha256": "2d36c70a48510bf319b5e6a985a8578fdabc89c468d8dea04ed00d01e4e239ca",
+      "bytes": 162907
     },
     {
       "id": "tutors-desktop",
       "file": "06-tutors-desktop.jpg",
-      "relativePath": "screenshots/run-002/06-tutors-desktop.jpg",
+      "relativePath": "screenshots/run-003/06-tutors-desktop.jpg",
       "state": "desktop",
       "page": "/pages/tutors.html",
       "feature": "tutors",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "eebf6813f89065fa36bad0520620996d7c8660291e5026d855d015435a5670ad",
-      "bytes": 229204
+      "sha256": "eca8bbb46f8e0576a821d2a38f860fe0502bd7e69cda6757412a2b6e701dbdb2",
+      "bytes": 229600
     },
     {
       "id": "plan-desktop",
       "file": "07-plan-desktop.jpg",
-      "relativePath": "screenshots/run-002/07-plan-desktop.jpg",
+      "relativePath": "screenshots/run-003/07-plan-desktop.jpg",
       "state": "desktop",
       "page": "/pages/plan.html",
       "feature": "plan builder",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5ce413f5a50aa6edaba8e835eef5fa14e22ecbbeac27fe149893e693e4aeb533",
-      "bytes": 136586
+      "sha256": "36da7c1e7d2ba2e6ee3e9a8e13ebf3d797a2f29bf2941cfa80ebcf5f41a5dedc",
+      "bytes": 136846
     },
     {
       "id": "plan-configured",
       "file": "08-plan-configured.jpg",
-      "relativePath": "screenshots/run-002/08-plan-configured.jpg",
+      "relativePath": "screenshots/run-003/08-plan-configured.jpg",
       "state": "plan configured",
       "page": "/pages/plan.html",
       "feature": "plan estimate",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "29b6cf54996883776d86bb115b82cfa2b33e4e200c5ffbb8ac8b8c8a1f3eb9c1",
-      "bytes": 141747
+      "sha256": "33dcfd6ceef89bb75d7583a9a44d49ae67b579d664a453d0137df254167f6fb2",
+      "bytes": 141992
     },
     {
       "id": "plan-confirmed",
       "file": "09-plan-confirmed.jpg",
-      "relativePath": "screenshots/run-002/09-plan-confirmed.jpg",
+      "relativePath": "screenshots/run-003/09-plan-confirmed.jpg",
       "state": "plan requested",
       "page": "/pages/plan.html",
       "feature": "plan confirmation",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ffb36d6320016260e60c2a41b0a8c63ca25d43b688b4b62dcfd9c580e2f97360",
-      "bytes": 166467
+      "sha256": "0a0bf0d85f4f7a94ed819f152a4f464a3f32065d58163e725f7192ca8136bf17",
+      "bytes": 166618
     },
     {
       "id": "notes-desktop",
       "file": "10-notes-desktop.jpg",
-      "relativePath": "screenshots/run-002/10-notes-desktop.jpg",
+      "relativePath": "screenshots/run-003/10-notes-desktop.jpg",
       "state": "desktop",
       "page": "/pages/notes.html",
       "feature": "notes index",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ad9abf600e380b28ba3110195cdf7f0e23d0a92925f215b9c50a887e6dd99e2e",
-      "bytes": 134468
+      "sha256": "47c47f8bc933045b7b9a40873f6a17c7d29a11e16097d2ad7b7e5775de457121",
+      "bytes": 134693
     },
     {
       "id": "article-desktop",
       "file": "11-article-desktop.jpg",
-      "relativePath": "screenshots/run-002/11-article-desktop.jpg",
+      "relativePath": "screenshots/run-003/11-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/notes/what-a-first-session-looks-like.html",
       "feature": "note article",
@@ -294,13 +294,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a794c83316ada72c124e85e65fed32d3683b12c32ff30d854ab061f264c6b517",
-      "bytes": 131238
+      "sha256": "9eea93327e78fc2e9bf8792a80b4a1c61572783de7225ae78d53db4ba2daf52c",
+      "bytes": 135512
     },
     {
       "id": "plan-mobile",
       "file": "12-plan-mobile.jpg",
-      "relativePath": "screenshots/run-002/12-plan-mobile.jpg",
+      "relativePath": "screenshots/run-003/12-plan-mobile.jpg",
       "state": "mobile",
       "page": "/pages/plan.html",
       "feature": "plan mobile",
@@ -314,20 +314,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "cbef1d55bb0eb0c593348c660e1ac71bc29cb23a6229e63be0817733c17cccde",
-      "bytes": 111141
+      "sha256": "6f72412c66f8fe89a0feeb2654f824891c25a419fcb7450153cb2c979ee8f7db",
+      "bytes": 111271
     }
   ],
   "latest": {
-    "runId": "run-002",
-    "revision": 2,
+    "runId": "run-003",
+    "revision": 3,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T11:43:13.084477Z",
-    "markdownSha256": "0bf94803436e49092735dc2574e79cb5716c35fcbdb6cb2e93019fcf3c45a246",
-    "pdfSha256": "7cc1fc309a6600eebd6f943e2b4566edfa64d04e80519d4d6af6487bbb6b9416",
-    "seal": "d6e3ed7104c25925c869da9270090d4c5e35a950fa0e680ee2e9c085d3a0cfd3"
+    "runAt": "2026-12-17T12:10:55.735970Z",
+    "markdownSha256": "dfb201a0db1a872fd43f42106ee647d538be2283f4ac289715c4210a5d06bb0c",
+    "pdfSha256": "b66e8839920e68310f6cec6bab0aeca5eececbaded152a1cecfbf0449b88d84f",
+    "seal": "e943610f6d3ad2c8abceae7742ae446c1d3bcb9d137dbffdc1c8ccaed8e1b3a4"
   },
   "summary": {
     "total": 12,
@@ -354,11 +354,19 @@
       "runId": "run-002",
       "date": "2026-12-17T11:43:13.084477Z",
       "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 12 reviewed screenshots."
+    },
+    {
+      "revision": 3,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-003",
+      "date": "2026-12-17T12:10:55.735970Z",
+      "summary": "Revision 3 aligns the header, footer, bands, and section content to one shared horizontal grid and recaptures 12 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "d6e3ed7104c25925c869da9270090d4c5e35a950fa0e680ee2e9c085d3a0cfd3",
+    "digest": "e943610f6d3ad2c8abceae7742ae446c1d3bcb9d137dbffdc1c8ccaed8e1b3a4",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

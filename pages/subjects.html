@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subjects | Fieldwork</title>
+    <meta name="description" content="Maths, English, sciences, languages, study skills, and exam prep tutoring by school stage at Fieldwork Learning." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#24553f" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-subjects" data-page="subjects">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">FW</span>
+    <span class="brand-text"><span class="brand-name">Fieldwork</span><span class="brand-sub">Tutoring co-op for curious learners</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link is-active" href="pages/subjects.html" aria-current="page">Subjects</a><a class="nav-link" href="pages/tutors.html">Tutors</a><a class="nav-link" href="pages/plan.html">Learning Plan</a><a class="nav-link" href="pages/notes.html">Notes</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/plan.html">Build a learning plan</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="note-label">Subjects / Six areas</p>
+    <h1>Pick the subject. <mark>We find the tutor.</mark></h1>
+    <p>Every subject card shows the stages we teach, how many co-op tutors cover it, and what a typical session looks like. Filter by school stage to narrow the list.</p>
+  </header>
+  <section class="subjects-section" aria-labelledby="subjects-list-title">
+    <h2 id="subjects-list-title" class="sr-only">Subjects by school stage</h2>
+    <div class="subjects-bar">
+      <div class="chip-row" role="group" aria-label="Filter subjects by school stage"><button type="button" class="chip" data-stage="All" aria-pressed="true">All stages</button><button type="button" class="chip" data-stage="Primary" aria-pressed="false">Primary</button><button type="button" class="chip" data-stage="Middle" aria-pressed="false">Middle</button><button type="button" class="chip" data-stage="Secondary" aria-pressed="false">Secondary</button><button type="button" class="chip" data-stage="Exams" aria-pressed="false">Exams</button></div>
+      <p class="result-count" id="subject-count" role="status" aria-live="polite">Showing 6 of 6 subjects</p>
+    </div>
+    <div class="subject-grid" id="subject-grid"><article class="subject-card" data-stages="Primary|Middle|Secondary">
+  <div class="subject-card__media"><img src="assets/images/visuals/fieldwork-geometry.png" alt="Maths learning still life" width="720" height="720" loading="lazy" decoding="async" /><span class="subject-count">5 tutors</span></div>
+  <div class="subject-card__body">
+    <h3>Maths</h3>
+    <p>Number sense, reasoning, and problem solving from early arithmetic to GCSE and A-level mechanics.</p>
+    <ul class="stage-tags"><li>Primary</li><li>Middle</li><li>Secondary</li></ul>
+    <p class="subject-focus"><strong>Focus:</strong> Fractions, algebra, geometry, mechanics</p>
+    <ol class="session-list"><li>A short number talk to warm up</li><li>One core idea modelled out loud</li><li>Guided practice with the tutor stepping back</li><li>A small take-home task, never a worksheet dump</li></ol>
+    <a class="btn btn--slim btn--green" href="pages/plan.html?subject=maths">Plan Maths sessions</a>
+  </div>
+</article><article class="subject-card" data-stages="Primary|Middle|Secondary">
+  <div class="subject-card__media"><img src="assets/images/visuals/fieldwork-books.png" alt="English &amp; Writing learning still life" width="720" height="720" loading="lazy" decoding="async" /><span class="subject-count">4 tutors</span></div>
+  <div class="subject-card__body">
+    <h3>English &amp; Writing</h3>
+    <p>Reading confidence, close analysis, and clear essay writing for school and exam papers.</p>
+    <ul class="stage-tags"><li>Primary</li><li>Middle</li><li>Secondary</li></ul>
+    <p class="subject-focus"><strong>Focus:</strong> Comprehension, essays, unseen poetry</p>
+    <ol class="session-list"><li>Read a short shared passage</li><li>Pull apart one paragraph together</li><li>Plan and write a timed response</li><li>Edit for clarity and evidence</li></ol>
+    <a class="btn btn--slim btn--green" href="pages/plan.html?subject=english">Plan English &amp; Writing sessions</a>
+  </div>
+</article><article class="subject-card" data-stages="Middle|Secondary|Exams">
+  <div class="subject-card__media"><img src="assets/images/visuals/fieldwork-science.png" alt="Sciences learning still life" width="720" height="720" loading="lazy" decoding="async" /><span class="subject-count">3 tutors</span></div>
+  <div class="subject-card__body">
+    <h3>Sciences</h3>
+    <p>Biology, chemistry, and physics taught through the big ideas and the practical questions exams ask.</p>
+    <ul class="stage-tags"><li>Middle</li><li>Secondary</li><li>Exams</li></ul>
+    <p class="subject-focus"><strong>Focus:</strong> Cells, bonding, forces, required practicals</p>
+    <ol class="session-list"><li>Retrieval warm-up on last week</li><li>One concept explained with a real example</li><li>Exam-style questions with worked reasoning</li><li>Required practical recap</li></ol>
+    <a class="btn btn--slim btn--green" href="pages/plan.html?subject=science">Plan Sciences sessions</a>
+  </div>
+</article><article class="subject-card" data-stages="Primary|Middle|Secondary">
+  <div class="subject-card__media"><img src="assets/images/visuals/fieldwork-globe.png" alt="Languages learning still life" width="720" height="720" loading="lazy" decoding="async" /><span class="subject-count">3 tutors</span></div>
+  <div class="subject-card__body">
+    <h3>Languages</h3>
+    <p>French, Spanish, and Mandarin conversation, grammar, and writing with plenty of spoken practice.</p>
+    <ul class="stage-tags"><li>Primary</li><li>Middle</li><li>Secondary</li></ul>
+    <p class="subject-focus"><strong>Focus:</strong> Speaking confidence, tenses, listening</p>
+    <ol class="session-list"><li>Two minutes of warm conversation</li><li>One grammar pattern through examples</li><li>Speaking task built around your interests</li><li>Short listening or writing task</li></ol>
+    <a class="btn btn--slim btn--green" href="pages/plan.html?subject=languages">Plan Languages sessions</a>
+  </div>
+</article><article class="subject-card" data-stages="Middle|Secondary|Exams">
+  <div class="subject-card__media"><img src="assets/images/visuals/fieldwork-desk.png" alt="Study Skills learning still life" width="720" height="720" loading="lazy" decoding="async" /><span class="subject-count">2 tutors</span></div>
+  <div class="subject-card__body">
+    <h3>Study Skills</h3>
+    <p>Planning, note-making, retrieval practice, and breaking big syllabuses into weekly work.</p>
+    <ul class="stage-tags"><li>Middle</li><li>Secondary</li><li>Exams</li></ul>
+    <p class="subject-focus"><strong>Focus:</strong> Revision plans, memory, time management</p>
+    <ol class="session-list"><li>Audit how you currently revise</li><li>Build a realistic weekly plan</li><li>Practise one retrieval routine</li><li>Review what stuck and adjust</li></ol>
+    <a class="btn btn--slim btn--green" href="pages/plan.html?subject=study-skills">Plan Study Skills sessions</a>
+  </div>
+</article><article class="subject-card" data-stages="Secondary|Exams">
+  <div class="subject-card__media"><img src="assets/images/visuals/fieldwork-abacus.png" alt="Exam Prep learning still life" width="720" height="720" loading="lazy" decoding="async" /><span class="subject-count">2 tutors</span></div>
+  <div class="subject-card__body">
+    <h3>Exam Prep</h3>
+    <p>Short, focused blocks on timing, command words, mark schemes, and calm exam-day routines.</p>
+    <ul class="stage-tags"><li>Secondary</li><li>Exams</li></ul>
+    <p class="subject-focus"><strong>Focus:</strong> Timing, command words, past papers</p>
+    <ol class="session-list"><li>Warm-up question under timed conditions</li><li>Walk through the mark scheme together</li><li>Target the weakest question type</li><li>Finish with an exam-day checklist</li></ol>
+    <a class="btn btn--slim btn--green" href="pages/plan.html?subject=exam-prep">Plan Exam Prep sessions</a>
+  </div>
+</article></div>
+    <div class="empty-state" id="subject-empty" hidden><h2>No subjects match that stage.</h2><p>Try another stage or show every subject.</p><button type="button" class="btn btn--green" data-reset-subjects>Show all subjects</button></div>
+  </section>
+  <section class="subjects-note" aria-label="Not sure where to start">
+    <div><p class="note-label">Not sure which subject?</p><h2>Start with the homework that ends in tears.</h2><p>If you are unsure whether the issue is maths, reading, or organisation, book the free intro call and we will help you work it out. No subject choice needed yet.</p></div>
+    <a class="btn btn--green" href="pages/plan.html">Open the plan builder</a>
+  </section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Fieldwork</p>
+      <p class="footer-note">A small co-op of teachers and subject specialists offering one-to-one tutoring for years 4 to 13, online and at the library.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/subjects.html">Subjects</a><a href="pages/tutors.html">Tutors</a><a href="pages/plan.html">Learning Plan</a><a href="pages/notes.html">Notes</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Fieldwork Learning</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

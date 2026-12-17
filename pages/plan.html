@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning Plan | Fieldwork</title>
+    <meta name="description" content="Build a tutoring learning plan with subject, year, format, monthly sessions, goals, live estimate, and saved confirmation." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#24553f" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-plan" data-page="plan">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">FW</span>
+    <span class="brand-text"><span class="brand-name">Fieldwork</span><span class="brand-sub">Tutoring co-op for curious learners</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/subjects.html">Subjects</a><a class="nav-link" href="pages/tutors.html">Tutors</a><a class="nav-link is-active" href="pages/plan.html" aria-current="page">Learning Plan</a><a class="nav-link" href="pages/notes.html">Notes</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/plan.html">Build a learning plan</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="page-head">
+    <p class="note-label">Learning plan / Two minutes</p>
+    <h1>Build a plan that <mark>fits your week.</mark></h1>
+    <p>Choose a subject, year, format, and how often you would like sessions. The estimate updates as you go, and nothing is charged or committed.</p>
+  </header>
+  <section class="plan-layout" aria-labelledby="plan-builder-title">
+    <h2 id="plan-builder-title" class="sr-only">Learning plan builder</h2>
+    <form class="plan-form" id="plan-form" novalidate>
+      <fieldset class="plan-block">
+        <legend><span>01</span> What subject needs a hand?</legend>
+        <div class="plan-two"><div class="plan-field"><label for="plan-subject">Subject</label><div class="select-wrap"><select id="plan-subject" name="subject"><option value="maths">Maths</option><option value="english">English &amp; Writing</option><option value="science">Sciences</option><option value="languages">Languages</option><option value="study-skills">Study Skills</option><option value="exam-prep">Exam Prep</option></select></div></div><div class="plan-field"><label for="plan-year">Year group</label><div class="select-wrap"><select id="plan-year" name="year"><option value="Year 4 to 6">Year 4 to 6</option><option value="Year 7 to 9">Year 7 to 9</option><option value="Year 10 to 11">Year 10 to 11</option><option value="Year 12 to 13">Year 12 to 13</option></select></div></div></div>
+      </fieldset>
+      <fieldset class="plan-block">
+        <legend><span>02</span> Where should sessions happen?</legend>
+        <div class="format-options"><label class="format-option"><input type="radio" name="format" value="Online" data-price="42" checked /><span><strong>Online</strong><em>$42 per session</em></span></label><label class="format-option"><input type="radio" name="format" value="In person at the library" data-price="52" /><span><strong>In person at the library</strong><em>$52 per session</em></span></label><label class="format-option"><input type="radio" name="format" value="Either" data-price="46" /><span><strong>Either</strong><em>$46 per session</em></span></label></div>
+      </fieldset>
+      <fieldset class="plan-block">
+        <legend><span>03</span> How many sessions a month?</legend>
+        <div class="freq-options"><label class="freq-option"><input type="radio" name="sessions" value="4" checked /><span><strong>4 sessions</strong><em>Steady: 4 sessions a month, once a week</em></span></label><label class="freq-option"><input type="radio" name="sessions" value="6" /><span><strong>6 sessions</strong><em>Focused: 6 sessions a month, mainly weekly</em></span></label><label class="freq-option"><input type="radio" name="sessions" value="8" /><span><strong>8 sessions</strong><em>Intensive: 8 sessions a month, twice a week</em></span></label></div>
+      </fieldset>
+      <fieldset class="plan-block">
+        <legend><span>04</span> What are we aiming for?</legend>
+        <p class="plan-hint" id="goal-hint">Pick at least one. Tutors use these to shape the first four sessions.</p>
+        <div class="goal-grid"><label class="goal-option"><input type="checkbox" name="goal" value="Build confidence" /><span>Build confidence</span></label><label class="goal-option"><input type="checkbox" name="goal" value="Catch up on gaps" /><span>Catch up on gaps</span></label><label class="goal-option"><input type="checkbox" name="goal" value="Stretch and challenge" /><span>Stretch and challenge</span></label><label class="goal-option"><input type="checkbox" name="goal" value="Exam technique" /><span>Exam technique</span></label></div>
+      </fieldset>
+      <fieldset class="plan-block">
+        <legend><span>05</span> Who should we reply to?</legend>
+        <div class="plan-two"><div class="plan-field"><label for="plan-student">Learner first name</label><input id="plan-student" name="student" type="text" autocomplete="off" required /></div><div class="plan-field"><label for="plan-email">Parent or carer email</label><input id="plan-email" name="email" type="email" autocomplete="email" required /></div></div>
+      </fieldset>
+    </form>
+    <aside class="plan-summary" aria-label="Learning plan summary">
+      <p class="note-label">Your draft plan</p>
+      <h2 id="summary-subject">Maths</h2>
+      <p class="summary-year" id="summary-year">Year 7 to 9 / Online</p>
+      <dl class="plan-summary-list">
+        <div><dt>Sessions</dt><dd id="summary-sessions">4 sessions a month</dd></div>
+        <div><dt>Format</dt><dd id="summary-format">Online / $42 per session</dd></div>
+        <div><dt>Goals</dt><dd id="summary-goals">None selected yet</dd></div>
+        <div class="summary-total"><dt>Monthly estimate</dt><dd id="summary-total">$168</dd></div>
+      </dl>
+      <p class="summary-note" id="summary-note">Four weekly sessions is a steady start. Most families begin here and review after half a term.</p>
+      <button type="submit" form="plan-form" class="btn btn--green btn--full">Request this plan</button>
+      <p class="form-status" id="plan-status" role="status" aria-live="polite">No payment now. We reply with a tutor suggestion within one working day.</p>
+    </aside>
+  </section>
+  <section class="plan-result" id="plan-result" hidden aria-labelledby="plan-result-title"></section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Fieldwork</p>
+      <p class="footer-note">A small co-op of teachers and subject specialists offering one-to-one tutoring for years 4 to 13, online and at the library.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/subjects.html">Subjects</a><a href="pages/tutors.html">Tutors</a><a href="pages/plan.html">Learning Plan</a><a href="pages/notes.html">Notes</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Fieldwork Learning</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

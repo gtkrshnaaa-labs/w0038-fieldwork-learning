@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 1
-- Generated: 2026-12-17T07:42:18.674946Z
+- Revision: 2
+- Generated: 2026-12-17T11:43:13.084477Z
 - Project: Fieldwork Learning
 - Target: http://127.0.0.1:4347/
-- Git commit: `b586c3ecc1cec3d92c644587cfdd8fe77083ad16`
+- Git commit: `0c9fa6ce5d5e8dfe23846cc6b806a1cf385bb04e`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -61,24 +61,24 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-001/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-001/02-home-mobile.jpg) |
-| subjects-desktop | `/pages/subjects.html` | subjects | yes | passed | 100/100 | PASS | PASS | [subjects-desktop](screenshots/run-001/03-subjects-desktop.jpg) |
-| subjects-primary | `/pages/subjects.html` | stage filter | yes | passed | 100/100 | PASS | PASS | [subjects-primary](screenshots/run-001/04-subjects-primary.jpg) |
-| subjects-exams | `/pages/subjects.html` | stage filter | yes | passed | 100/100 | PASS | PASS | [subjects-exams](screenshots/run-001/05-subjects-exams.jpg) |
-| tutors-desktop | `/pages/tutors.html` | tutors | yes | passed | 100/100 | PASS | PASS | [tutors-desktop](screenshots/run-001/06-tutors-desktop.jpg) |
-| plan-desktop | `/pages/plan.html` | plan builder | yes | passed | 100/100 | PASS | PASS | [plan-desktop](screenshots/run-001/07-plan-desktop.jpg) |
-| plan-configured | `/pages/plan.html` | plan estimate | yes | passed | 100/100 | PASS | PASS | [plan-configured](screenshots/run-001/08-plan-configured.jpg) |
-| plan-confirmed | `/pages/plan.html` | plan confirmation | yes | passed | 100/100 | PASS | PASS | [plan-confirmed](screenshots/run-001/09-plan-confirmed.jpg) |
-| notes-desktop | `/pages/notes.html` | notes index | yes | passed | 100/100 | PASS | PASS | [notes-desktop](screenshots/run-001/10-notes-desktop.jpg) |
-| article-desktop | `/pages/notes/what-a-first-session-looks-like.html` | note article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-001/11-article-desktop.jpg) |
-| plan-mobile | `/pages/plan.html` | plan mobile | yes | passed | 100/100 | PASS | PASS | [plan-mobile](screenshots/run-001/12-plan-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
+| subjects-desktop | `/pages/subjects.html` | subjects | yes | passed | 100/100 | PASS | PASS | [subjects-desktop](screenshots/run-002/03-subjects-desktop.jpg) |
+| subjects-primary | `/pages/subjects.html` | stage filter | yes | passed | 100/100 | PASS | PASS | [subjects-primary](screenshots/run-002/04-subjects-primary.jpg) |
+| subjects-exams | `/pages/subjects.html` | stage filter | yes | passed | 100/100 | PASS | PASS | [subjects-exams](screenshots/run-002/05-subjects-exams.jpg) |
+| tutors-desktop | `/pages/tutors.html` | tutors | yes | passed | 100/100 | PASS | PASS | [tutors-desktop](screenshots/run-002/06-tutors-desktop.jpg) |
+| plan-desktop | `/pages/plan.html` | plan builder | yes | passed | 100/100 | PASS | PASS | [plan-desktop](screenshots/run-002/07-plan-desktop.jpg) |
+| plan-configured | `/pages/plan.html` | plan estimate | yes | passed | 100/100 | PASS | PASS | [plan-configured](screenshots/run-002/08-plan-configured.jpg) |
+| plan-confirmed | `/pages/plan.html` | plan confirmation | yes | passed | 100/100 | PASS | PASS | [plan-confirmed](screenshots/run-002/09-plan-confirmed.jpg) |
+| notes-desktop | `/pages/notes.html` | notes index | yes | passed | 100/100 | PASS | PASS | [notes-desktop](screenshots/run-002/10-notes-desktop.jpg) |
+| article-desktop | `/pages/notes/what-a-first-session-looks-like.html` | note article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-002/11-article-desktop.jpg) |
+| plan-mobile | `/pages/plan.html` | plan mobile | yes | passed | 100/100 | PASS | PASS | [plan-mobile](screenshots/run-002/12-plan-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-001/01-home-desktop.jpg)
+![home-desktop](screenshots/run-002/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -90,13 +90,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/01-home-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-001/02-home-mobile.jpg)
+![home-mobile](screenshots/run-002/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -108,13 +108,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/02-home-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### subjects-desktop
 
-![subjects-desktop](screenshots/run-001/03-subjects-desktop.jpg)
+![subjects-desktop](screenshots/run-002/03-subjects-desktop.jpg)
 
 - Page: `/pages/subjects.html`
 - Feature: subjects
@@ -126,13 +126,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/03-subjects-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/03-subjects-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### subjects-primary
 
-![subjects-primary](screenshots/run-001/04-subjects-primary.jpg)
+![subjects-primary](screenshots/run-002/04-subjects-primary.jpg)
 
 - Page: `/pages/subjects.html`
 - Feature: stage filter
@@ -144,13 +144,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/04-subjects-primary.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/04-subjects-primary.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### subjects-exams
 
-![subjects-exams](screenshots/run-001/05-subjects-exams.jpg)
+![subjects-exams](screenshots/run-002/05-subjects-exams.jpg)
 
 - Page: `/pages/subjects.html`
 - Feature: stage filter
@@ -162,13 +162,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/05-subjects-exams.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/05-subjects-exams.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### tutors-desktop
 
-![tutors-desktop](screenshots/run-001/06-tutors-desktop.jpg)
+![tutors-desktop](screenshots/run-002/06-tutors-desktop.jpg)
 
 - Page: `/pages/tutors.html`
 - Feature: tutors
@@ -180,13 +180,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/06-tutors-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/06-tutors-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### plan-desktop
 
-![plan-desktop](screenshots/run-001/07-plan-desktop.jpg)
+![plan-desktop](screenshots/run-002/07-plan-desktop.jpg)
 
 - Page: `/pages/plan.html`
 - Feature: plan builder
@@ -198,13 +198,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/07-plan-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/07-plan-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### plan-configured
 
-![plan-configured](screenshots/run-001/08-plan-configured.jpg)
+![plan-configured](screenshots/run-002/08-plan-configured.jpg)
 
 - Page: `/pages/plan.html`
 - Feature: plan estimate
@@ -216,13 +216,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/08-plan-configured.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/08-plan-configured.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### plan-confirmed
 
-![plan-confirmed](screenshots/run-001/09-plan-confirmed.jpg)
+![plan-confirmed](screenshots/run-002/09-plan-confirmed.jpg)
 
 - Page: `/pages/plan.html`
 - Feature: plan confirmation
@@ -234,13 +234,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/09-plan-confirmed.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/09-plan-confirmed.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### notes-desktop
 
-![notes-desktop](screenshots/run-001/10-notes-desktop.jpg)
+![notes-desktop](screenshots/run-002/10-notes-desktop.jpg)
 
 - Page: `/pages/notes.html`
 - Feature: notes index
@@ -252,13 +252,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/10-notes-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/10-notes-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### article-desktop
 
-![article-desktop](screenshots/run-001/11-article-desktop.jpg)
+![article-desktop](screenshots/run-002/11-article-desktop.jpg)
 
 - Page: `/pages/notes/what-a-first-session-looks-like.html`
 - Feature: note article
@@ -270,13 +270,13 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/11-article-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/11-article-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### plan-mobile
 
-![plan-mobile](screenshots/run-001/12-plan-mobile.jpg)
+![plan-mobile](screenshots/run-002/12-plan-mobile.jpg)
 
 - Page: `/pages/plan.html`
 - Feature: plan mobile
@@ -288,15 +288,17 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/12-plan-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/12-plan-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 
 ## Findings and Fixes
 
 - Revision 1 passed the initial implementation audit at 100/100.
-- Automated Playwright and axe checks pass with zero violations; all required screenshots were reviewed at 100/100.
+- Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
+- The audit findings and revised art direction are documented in `docs/design-audit.md`.
+- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -311,13 +313,15 @@ Complete Tutoring co-op with stage-filtered subjects, tutor profiles, a learning
 
 ## Existing Evidence Audit
 
-- Revision 1 seals fresh evidence under `screenshots/run-001` at 100/100.
+- Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
+- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 12 | 2026-12-17T07:42:18.674946Z |
+| 2 | verified | 100/100 | run-002 | 12 | 2026-12-17T11:43:13.084477Z |
 
 ## Verification Seal
 

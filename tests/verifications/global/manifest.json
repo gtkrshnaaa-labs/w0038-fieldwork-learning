@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T07:42:19.604368Z",
+  "project": "Fieldwork Learning",
+  "packages": [
+    {
+      "id": "task-002-fieldwork-learning",
+      "path": "tasks/task-002-fieldwork-learning",
+      "revision": 1,
+      "score": 100,
+      "evidence": "12/12",
+      "seal": "3dcd3f8e07097b467442ffc791f741fce20aade5baae31d8f4da627bdb282ff7"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 12,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "8f82dfa7253e00caa4a4ce267e771738c286cdffab3741556e4b736047d96d37"
+}

@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Exercise-book bright with ruled paper, butter yellow highlighter, grass green ink, coral annotations, Plus Jakarta Sans, and Caveat handwritten notes. A warm workbook-inspired system: ruled-paper panels, highlighter-marked headings, taped images, sticky-note callouts, dashed connectors, and Caveat margin notes against grass green and butter yellow. All visual styling lives in a single bespoke `src/styles/site.css`.
+Trustworthy education brand with forest green, warm paper, soft sage, Source Serif 4, and Plus Jakarta Sans. A calm, photography-first tutoring system with clean cards, hairline rules, soft ambient shadows, 6px controls, and editorial serif headings. Neutral image panels replace the ruled workbook, handwriting, sticky notes, and highlighter treatment, while keeping image slots ready for real tutor and classroom photography.
 
 ## Features
 

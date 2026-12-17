@@ -5,7 +5,7 @@
 - Concept: Tutoring co-op with stage-filtered subjects, tutor profiles, a learning plan builder, and parent notes
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Exercise-book bright with ruled paper, butter yellow highlighter, grass green ink, coral annotations, Plus Jakarta Sans, and Caveat handwritten notes
+- Design direction: Trustworthy education brand with forest green, warm paper, soft sage, Source Serif 4, and Plus Jakarta Sans
 
 ## 1. Product Summary
 Fieldwork Learning is a design stock tutoring co-op site. It presents six subjects filterable by school stage, four tutor profiles, three parent-facing notes, and a learning plan builder that estimates a monthly fee and saves a plan request.
@@ -24,7 +24,7 @@ Fieldwork Learning is a design stock tutoring co-op site. It presents six subjec
 Parents and carers of school-age learners who want steady, personal tutoring without a call-centre agency.
 
 ## 5. Brand and Visual Direction
-A warm workbook-inspired system: ruled-paper panels, highlighter-marked headings, taped images, sticky-note callouts, dashed connectors, and Caveat margin notes against grass green and butter yellow. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A calm, photography-first tutoring system with clean cards, hairline rules, soft ambient shadows, 6px controls, and editorial serif headings. Neutral image panels replace the ruled workbook, handwriting, sticky notes, and highlighter treatment, while keeping image slots ready for real tutor and classroom photography. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |

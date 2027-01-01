@@ -1,7 +1,7 @@
 {
   "project": "w0038-fieldwork-learning",
   "designSystem": "default-monochrome-light",
-  "generatedAt": "2027-01-01T11:34:33.506Z",
+  "generatedAt": "2027-01-01T12:30:39.907Z",
   "screenshots": [
     {
       "id": "01",
@@ -14,8 +14,8 @@
       "id": "02",
       "file": "screenshots/w0038-fieldwork-learning/02-home-full-desktop.jpg",
       "label": "Home Full Page (Desktop)",
-      "bytes": 443441,
-      "sha256": "01ca55bf3a1cb06148c26b247d90296e11aad608a06210c7f5bce979d0115db9"
+      "bytes": 438584,
+      "sha256": "e7dc1f074804b564576d301b9fa186af4748fc0560db670aea01e3f4a0980652"
     },
     {
       "id": "03",
@@ -28,8 +28,8 @@
       "id": "04",
       "file": "screenshots/w0038-fieldwork-learning/09-home-full-mobile.jpg",
       "label": "Home Full Page (Mobile)",
-      "bytes": 382677,
-      "sha256": "17f835b36fd53de3a68c2507ccfa365c2b8171784dddd16203b60f44e190758f"
+      "bytes": 372622,
+      "sha256": "c5e1557316f95963e1abd8d85eac430d72c96eb7d2c081bfb184a9e1c553d231"
     }
   ],
   "browserErrors": []

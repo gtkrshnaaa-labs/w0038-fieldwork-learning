@@ -1,26 +1,36 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T12:10:57.302692Z",
-  "project": "Fieldwork Learning",
-  "packages": [
+  "project": "w0038-fieldwork-learning",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T11:34:33.506Z",
+  "screenshots": [
     {
-      "id": "task-002-fieldwork-learning",
-      "path": "tasks/task-002-fieldwork-learning",
-      "revision": 3,
-      "score": 100,
-      "evidence": "12/12",
-      "seal": "e943610f6d3ad2c8abceae7742ae446c1d3bcb9d137dbffdc1c8ccaed8e1b3a4"
+      "id": "01",
+      "file": "screenshots/w0038-fieldwork-learning/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 109973,
+      "sha256": "d32ded393a0d3bbe59effe47b42539806569cb7f27f52fd49cd8a5c57d2fa946"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0038-fieldwork-learning/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 443441,
+      "sha256": "01ca55bf3a1cb06148c26b247d90296e11aad608a06210c7f5bce979d0115db9"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0038-fieldwork-learning/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 60161,
+      "sha256": "864a989fee2c7d9a01307df852fc2e12674c3953b94cb536f6246b439a85306c"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0038-fieldwork-learning/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 382677,
+      "sha256": "17f835b36fd53de3a68c2507ccfa365c2b8171784dddd16203b60f44e190758f"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 12,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "994e163d6d59495d375e934b2dc75e300b9474a5149a03c00d83e50a884acc2c"
+  "browserErrors": []
 }
